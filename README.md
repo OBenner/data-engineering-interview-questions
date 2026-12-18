@@ -320,3 +320,10 @@
 <h3>Please contribute to this repository to help it make better. Any change like new question, code improvement, doc improvement etc is very welcome.</h3>
 <p align="center">See <a href="./CONTRIBUTING.md">CONTRIBUTING.md</a> for quick checks and guidelines.</p>
 </div>
+
+<div>
+<h2 align="center">License</h2>
+<p>Oleg Miagkov (@OBenner) licenses his original interview questions and answers in <code>content/</code> under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. See <a href="./LICENSE">LICENSE</a> for the full terms.</p>
+<p>You may share and translate this material for noncommercial purposes. Credit Oleg Miagkov, link to this repository and the license, and indicate any changes, including translations. If you publish an adaptation, license your contribution under CC BY-NC-SA 4.0 or a compatible license.</p>
+<p>This license excludes other contributors' work, third-party materials, images and scripts. Check the file history for individual contributions.</p>
+</div>
